@@ -1,3 +1,4 @@
 project: oss-hw2-1496
 owner: parkjinwon
-status: draft
+status: main-parkjinwon
+
