@@ -1,4 +1,3 @@
 project: oss-hw2-1496
 owner: parkjinwon
-status: main-parkjinwon
-
+status: merged-1496 by parkjinwon
